@@ -1,3 +1,4 @@
 *.pyc  # Ignore Python compiled bytecode
 *.log  # Ignore log files
 /venv/ #Ignore virtual environment folder (if you use one)
+.DS_Store # Ignore macOS files
